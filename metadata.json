@@ -1,0 +1,5 @@
+{
+  "name": "PokerLive Manager",
+  "description": "Real-time poker room management system with live table tracking, player timers, and role-based administration.",
+  "requestFramePermissions": []
+}
